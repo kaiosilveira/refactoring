@@ -2,6 +2,13 @@
 
 # Refactoring
 
+## At a glance
+
+- **Status:** all 61 refactorings listed in [the catalog](#the-refactoring-catalog) below, taken from the second edition of the book, are implemented, each one in its own repository.
+- **What each repo contains:** a "before / after" comparison of the working example, the test suite supporting the refactoring, a step-by-step description with `git diff`s for each step, and the commit history.
+- **Where to start:** **[Extract function](https://github.com/kaiosilveira/extract-function-refactoring)** is the first of the "essential" ones, and **[Replace Conditional with Polymorphism](https://github.com/kaiosilveira/replace-conditional-with-polymorphism-refactoring)** is a more involved one, with two working examples.
+- **Supporting tooling:** **[a template repository](https://github.com/kaiosilveira/refactoring-catalog-template)** sets up most of the boilerplate code and documentation for each refactoring, and a simple **[CLI tool](https://github.com/kaiosilveira/refactoring-catalog-cli)** assists with tasks such as generating the commit history table for each repo.
+
 Throughout my entire career, I've seen experienced engineers making the mistake of performing destructive\* changes in a code base and committing it as "refactoring". I'm no different and have done it myself more times than I can count. After reading the book and understanding in-depth what "refactoring" means as a discipline, I started to pay way more attention to the small details involved in changing existing code, either when aiming to improve its readability and architecture or when adding new functionality. Fowler mentions the "two hats" in the book as a metaphor to explain that we should do one thing at a time: we are either refactoring or introducing new code / changing behavior, but we should always try to avoid performing both actions at once.
 
 Another key aspect of refactoring is that although we can do it in a codebase that doesn't contain at least unit tests, it would be way harder, both psychologically and practically. "Psychologically" because we will constantly feel unsure about whether our changes are good and didn't change anything (unless we spend a lot of time doing manual, error-prone testing, of course). And "practically" because we would be potentially creating demand for reworks, introducing bugs that will haunt us in the future or even messing up with the commit history and clarity. These are the main points that highlight the importance of a healthy test suite around a given code base to allow a refactoring session to be pleasant and productive.
