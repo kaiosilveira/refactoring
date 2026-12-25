@@ -181,3 +181,6 @@
 [submodule "replace-superclass-with-delegate"]
 	path = replace-superclass-with-delegate
 	url = https://github.com/kaiosilveira/replace-superclass-with-delegate-refactoring.git
+[submodule "push-down-field"]
+	path = push-down-field
+	url = https://github.com/kaiosilveira/push-down-field-refactoring.git
